@@ -158,7 +158,7 @@ async def withdraw_callback(call: types.CallbackQuery):
     else:
         await call.message.answer(
             "❄️ <b>Заявка на вывод</b>\n\n"
-            "Напиши администратору свой ID и сумму для получения подарка Telegram или звёзд!",
+            "https://t.me/contact/1796420774:Z8eQuGe6SL_rYmLH связь с админестраторам для вывода не спамте он может занят",
             parse_mode="HTML",
         )
         await call.answer()
