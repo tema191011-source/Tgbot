@@ -262,7 +262,7 @@ async def successful_payment_handler(message: types.Message):
     cursor.execute("UPDATE users SET total_deposited = total_deposited + ? WHERE user_id = ?", (amount, user_id))
     conn.commit()
 
-    # Реферальный бонус 10%
+    # Реферальный бонус 10%🫪
     if user[3]:
         ref_bonus = max(1, int(amount * 0.1))
         update_balance(user[3], ref_bonus)
