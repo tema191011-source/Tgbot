@@ -158,7 +158,7 @@ async def withdraw_callback(call: types.CallbackQuery):
     else:
         await call.message.answer(
             "❄️ <b>Заявка на вывод</b>\n\n"
-            "https://t.me/contact/1796420774:Z8eQuGe6SL_rYmLH связь с админестраторам для вывода не спамте он может занят",
+            "юз:@star_shop_009 связь с админестраторам для вывода не спамте он может занят",
             parse_mode="HTML",
         )
         await call.answer()
@@ -356,7 +356,7 @@ async def upgrader_menu(message: types.Message):
     )
     await message.answer(
         f"⚡ <b>ЛЕДЯНОЙ АПГРЕЙДЕР</b>\n\n"
-        f"Ставка фиксированная: <b>20 ⭐</b> (или весь баланс, если меньше 20, но от 5 ⭐).\n"
+        f"Ставка фиксированная: <b>2000 ⭐</b> (или весь баланс, если меньше 20, но от 5 ⭐).\n"
         f"Твой баланс: <b>{user[2]} ⭐</b>\n\n"
         f"Выбери шанс успешного апгрейда:",
         parse_mode="HTML",
@@ -371,7 +371,7 @@ async def process_upgrade(call: types.CallbackQuery):
     mult = float(mult_str)
 
     user = get_user(call.from_user.id)
-    bet = 20 if user[2] >= 20 else user[2]
+    bet = 2000 if user[2] >= 2000 else user[2]
 
     if bet < 5:
         await call.answer("❌ Минимальная ставка для апгрейда — 5 ⭐!", show_alert=True)
