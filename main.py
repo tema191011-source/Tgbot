@@ -113,7 +113,7 @@ async def cmd_start(message: types.Message):
     user = get_user(message.from_user.id, message.from_user.username or message.from_user.first_name, ref_id)
 
     welcome_text = (
-        f"❄️ <b>Добро пожаловать в ледяное казино Artik_BET!</b> ❄️\n\n"
+        f"❄️ <b>Добро пожаловать в ледяное Artik_BET!</b> ❄️\n\n"
         f"Здесь холодный расчёт встречается с горячим азартом.\n"
         f"Твой баланс: <b>{user[2]} ⭐</b>\n\n"
         f"🧊 Открывай арктические кейсы\n"
